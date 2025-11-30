@@ -1,0 +1,47 @@
+2025-11-29 18:53:57 [main] INFO  transport.Main - === Запуск програми Train System ===
+2025-11-29 18:54:10 [main] INFO  transport.Main - Створено потяг типу 2 з назвою Київ -Львів
+2025-11-29 18:54:26 [main] INFO  transport.Menu - Виконання команди: add
+2025-11-29 18:55:04 [main] WARN  transport.Menu - Невідома команда: 2
+2025-11-29 18:55:14 [main] INFO  transport.Main - === Запуск програми Train System ===
+2025-11-29 18:55:28 [main] INFO  transport.Main - Створено потяг типу 3 з назвою Львів-Київ
+2025-11-29 18:55:36 [main] INFO  transport.Menu - Виконання команди: add
+2025-11-29 18:57:36 [main] INFO  transport.Menu - Користувач вибрав вихід.
+2025-11-29 18:57:36 [main] INFO  transport.Main - === Програма завершила роботу ===
+2025-11-29 19:02:24 [main] INFO  transport.Main - === Запуск програми Train System ===
+2025-11-29 19:02:41 [main] INFO  transport.Main - Створено потяг типу 1 з назвою Львів - Харків
+2025-11-29 19:02:47 [main] INFO  transport.Menu - Виконання команди: add
+2025-11-29 19:03:20 [main] INFO  transport.Menu - Виконання команди: show
+2025-11-29 19:03:32 [main] INFO  transport.Menu - Виконання команди: save
+2025-11-29 19:03:33 [main] INFO  transport.service.FileManager - Дані успішно збережено у файл: train_data.txt
+2025-11-29 19:03:43 [main] INFO  transport.Menu - Користувач вибрав вихід.
+2025-11-29 19:03:43 [main] INFO  transport.Main - === Програма завершила роботу ===
+2025-11-29 19:06:01 [main] INFO  transport.Main - === Запуск програми Train System ===
+2025-11-29 19:06:22 [main] INFO  transport.Main - Створено потяг типу 1 з назвою Львів-Житомир
+2025-11-29 19:06:30 [main] INFO  transport.Menu - Виконання команди: save
+2025-11-29 19:06:30 [main] ERROR transport.service.FileManager - ПОМИЛКА ЗБЕРЕЖЕННЯ у файл: train_data.txt
+java.io.FileNotFoundException: train_data.txt (Access is denied)
+	at java.io.FileOutputStream.open0(Native Method) ~[?:?]
+	at java.io.FileOutputStream.open(FileOutputStream.java:255) ~[?:?]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:210) ~[?:?]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:120) ~[?:?]
+	at java.io.FileWriter.<init>(FileWriter.java:67) ~[?:?]
+	at transport.service.FileManager.saveTrainToFile(FileManager.java:13) [classes/:?]
+	at transport.command.SaveToFileCommand.execute(SaveToFileCommand.java:25) [classes/:?]
+	at transport.Menu.run(Menu.java:76) [classes/:?]
+	at transport.Main.main(Main.java:23) [classes/:?]
+2025-11-29 19:13:49 [main] INFO  transport.Main - === Запуск програми Train System ===
+2025-11-29 19:14:06 [main] INFO  transport.Main - Створено потяг типу 1 з назвою Київ-Харків
+2025-11-29 19:14:12 [main] INFO  transport.Menu - Виконання команди: save
+2025-11-29 19:14:12 [main] ERROR transport.service.FileManager - ПОМИЛКА ЗБЕРЕЖЕННЯ у файл: train_data.txt
+java.io.FileNotFoundException: train_data.txt (Access is denied)
+	at java.io.FileOutputStream.open0(Native Method) ~[?:?]
+	at java.io.FileOutputStream.open(FileOutputStream.java:255) ~[?:?]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:210) ~[?:?]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:120) ~[?:?]
+	at java.io.FileWriter.<init>(FileWriter.java:67) ~[?:?]
+	at transport.service.FileManager.saveTrainToFile(FileManager.java:13) [classes/:?]
+	at transport.command.SaveToFileCommand.execute(SaveToFileCommand.java:25) [classes/:?]
+	at transport.Menu.run(Menu.java:76) [classes/:?]
+	at transport.Main.main(Main.java:23) [classes/:?]
+2025-11-29 21:34:50 [main] INFO  transport.Main - === Запуск програми Train System ===
+2025-11-29 21:35:01 [main] INFO  transport.Main - Створено потяг типу 4 з назвою 23

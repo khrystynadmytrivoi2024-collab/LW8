@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <File name="FileAppender" fileName="logs/app.log">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n</Pattern>
+            </PatternLayout>
+        </File>
+
+        <SMTP name="MailAppender"
+              subject="CRITICAL ERROR: Train System Exception"
+              to="khrystyna.dmytriv.oi.2024@lpnu.ua"
+              from="khrystyna.dmytriv.oi.2024@lpnu.ua"
+              smtpHost="smtp.gmail.com"
+              smtpPort="465"
+              smtpProtocol="smtps"
+              smtpUsername="khrystyna.dmytriv.oi.2024@lpnu.ua"
+              smtpPassword="joth apsv vfof acnm"
+              smtpDebug="true"
+              bufferSize="1">
+        </SMTP>
+    </Appenders>
+
+    <Loggers>
+        <Root level="info">
+            <AppenderRef ref="FileAppender"/>
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="MailAppender" level="error"/>
+        </Root>
+    </Loggers>
+</Configuration>
